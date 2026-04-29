@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Case Study 2  </title>
+</head>
+<body>
+    <script type="text/JavaScript">
+       let pilihan = ["batu","gunting","kertas"];
+       let userScore = 0;
+       let compScore = 0;
+
+       for (let i =1 ; i <= 3; i++) {
+        let user = prompt("Ronde " + i + " - Pilih: batu / gunting / kertas").toLowerCase();
+        let comp = pilihan[Math.floor(Math.random() * 3 )];
+
+        let hasil;
+
+        if (user === comp) {
+            hasil = "Draw";
+        } else if ( (user === "batu" && comp === "gunting") || (user === "gunting" && comp === "kertas") || (user === "kertas" && comp === "batu"))
+        {
+            hasil = "User Wins";
+            userScore++;
+        } else {
+            hasil = "Computer Wins";
+            compScore++;
+        }
+        console.log("User :" + user + "vs Computer " + comp + " = " + hasil);
+       }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+</head>
+<body>
+<script>
+    let pokemons = ["pikachu", "squirtle", "greninja"];
+
+    let electricType = ["pikachu", "raichu", "elekid"];
+    let waterType = ["squirtle", "lapras", "greninja"];
+
+    for (let i = 0; i < pokemons.length; i++) {
+        let nama = pokemons[i];
+
+        if (electricType.includes(nama)) {
+            console.log(nama + " termasuk Electric type pokemon");
+        } else if (waterType.includes(nama)) {
+            console.log(nama + " termasuk Water type pokemon");
+        } else {
+            console.log(nama + " tidak diketahui tipenya");
+        }
+    }
+</script>
+</body>
+</html>

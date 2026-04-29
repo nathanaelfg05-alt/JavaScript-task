@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sentinel Program</title>
+</head>
+<body>
+    <script>
+        let total = 0;
+
+        while (true) {
+            let input = prompt("Masukkan angka ");
+            let angka = parseFloat(input);
+
+            if (isNaN(angka)) {
+                console.log("Input bukan angka, coba lagi.");
+                continue;
+            }
+            if (angka === -1) {
+                break;
+            }
+            total += angka;
+        }
+
+        console.log("Total jumlah angka adalah: " + total);
+    </script>
+</body>
+</html>

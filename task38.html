@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Create Account</title>
+</head>
+<body>
+
+<h2>Create Account</h2>
+
+<input type="text" id="firstName" placeholder="First Name"><br><br>
+<input type="text" id="lastName" placeholder="Last Name"><br><br>
+<input type="text" id="country" placeholder="Country"><br><br>
+<input type="email" id="email" placeholder="Email"><br><br>
+<input type="text" id="phone" placeholder="Phone Number"><br><br>
+<input type="password" id="password" placeholder="Password"><br><br>
+<input type="password" id="confirm" placeholder="Confirm Password"><br><br>
+
+<label>
+    <input type="checkbox" id="terms"> Terms and Condition
+</label><br><br>
+
+<button onclick="createAccount()">Create</button>
+
+<script>
+function createAccount() {
+    let firstName = document.getElementById("firstName").value;
+    let lastName = document.getElementById("lastName").value;
+    let country = document.getElementById("country").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let password = document.getElementById("password").value;
+    let confirm = document.getElementById("confirm").value;
+    let terms = document.getElementById("terms").checked;
+
+    // tampilkan semua data
+    console.log("First Name:", firstName);
+    console.log("Last Name:", lastName);
+    console.log("Country:", country);
+    console.log("Email:", email);
+    console.log("Phone:", phone);
+
+    // cek password
+    if (password === confirm) {
+        console.log("Password sama");
+    } else {
+        console.log("Password tidak sama");
+    }
+
+    // cek terms
+    if (terms) {
+        console.log("Terms disetujui");
+    } else {
+        console.log("Terms belum disetujui");
+    }
+}
+</script>
+
+</body>
+</html>

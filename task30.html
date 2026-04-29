@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+</head>
+<body>
+<script>
+    let fruits = [];
+
+    for (let i = 0; ; i++) {
+        let input = prompt("Masukkan nama buah (ketik '0' untuk berhenti):");
+
+        if (input === null) {
+            break;
+        }
+
+        input = input.toLowerCase();
+
+        if (input === "0") {
+            break;
+        }
+
+        fruits.push(input);
+    }
+
+    console.log("Daftar buah:", fruits);
+</script>
+</body>
+</html>
